@@ -1,0 +1,6 @@
+{
+  "name": "Unified MRO Inventory Intelligence Platform",
+  "description": "A centralized inventory intelligence layer for SAP ECC to continuously analyze duplicates, deadstock, inventory visibility, and procurement across 8 fertilizer manufacturing plants.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
